@@ -2,249 +2,309 @@
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
-#wfhHand{
-  font-family:'Poppins',sans-serif;
-  background:linear-gradient(135deg,#ffe0ed,#fff0f6,#fce4ec);
-  color:#342033;
-  padding:22px 12px;
+#wfhMobile{
   width:100%;
+  max-width:100%;
+  margin:0 auto;
+  padding:10px;
   box-sizing:border-box;
-}
-#wfhHand *{box-sizing:border-box}
-
-#wfhHand .main{
-  max-width:440px;
-  margin:auto;
-}
-
-#wfhHand .card{
-  background:#fff;
-  border-radius:22px;
+  font-family:'Poppins',sans-serif;
+  background:#edf3fa;
+  color:#17304d;
   overflow:hidden;
-  box-shadow:0 12px 35px rgba(130,35,85,.13);
-  border:1px solid #f7c7dc;
+}
+#wfhMobile *{box-sizing:border-box}
+
+#wfhMobile .card{
+  width:100%;
+  max-width:430px;
+  margin:auto;
+  background:#fff;
+  border-radius:18px;
+  overflow:hidden;
+  border:1px solid #dce6f1;
+  box-shadow:0 8px 25px #17304d15;
 }
 
-#wfhHand .header{
-  background:linear-gradient(135deg,#c2185b,#ec407a);
-  color:white;
+#wfhMobile .header{
+  background:linear-gradient(140deg,#071a35,#075b91);
+  padding:24px 14px;
   text-align:center;
-  padding:28px 18px;
+  color:white;
 }
 
-#wfhHand .logo{
-  width:85px;
-  height:85px;
+#wfhMobile .logo{
+  width:75px;
+  height:75px;
   margin:0 auto 12px;
+  background:#fff;
+  color:#123e69;
+  border:2px solid #d6b66c;
   border-radius:50%;
-  background:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:36px;
+}
+
+#wfhMobile .header h1{
+  font-size:22px;
+  font-weight:800;
+  margin:0 0 6px;
+}
+
+#wfhMobile .header p{
+  font-size:11px;
+  margin:0;
+  color:#d9e8f7;
+}
+
+#wfhMobile .body{
+  padding:16px 13px;
+}
+
+#wfhMobile .status{
+  text-align:center;
+  background:#e9f7ef;
+  color:#16804a;
+  padding:8px;
+  border-radius:8px;
+  font-size:10px;
+  font-weight:700;
+  margin-bottom:15px;
+}
+
+#wfhMobile .heading{
+  text-align:center;
+  font-size:18px;
+  font-weight:800;
+  color:#103a65;
+  margin-bottom:7px;
+}
+
+#wfhMobile .intro{
+  font-size:11px;
+  color:#69798c;
+  line-height:1.8;
+  text-align:center;
+  margin-bottom:18px;
+}
+
+#wfhMobile .item{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  background:#f7f9fc;
+  border:1px solid #e5ebf3;
+  border-radius:11px;
+  padding:11px;
+  margin-bottom:9px;
+}
+
+#wfhMobile .icon{
+  width:36px;
+  height:36px;
+  min-width:36px;
+  border-radius:9px;
   display:flex;
   justify-content:center;
   align-items:center;
-  font-size:42px;
-  box-shadow:0 5px 18px #0002;
+  background:#e4effa;
+  font-size:18px;
 }
 
-#wfhHand h1{
-  font-size:24px;
-  font-weight:800;
-  margin:5px 0;
-}
-
-#wfhHand .subtitle{
-  font-size:13px;
-  opacity:.95;
-}
-
-#wfhHand .content{
-  padding:20px;
-}
-
-#wfhHand .verified{
-  display:block;
-  width:max-content;
-  margin:0 auto 17px;
-  background:#e8f8ee;
-  color:#168447;
-  padding:7px 15px;
-  border-radius:30px;
+#wfhMobile .item strong{
   font-size:12px;
-  font-weight:700;
-}
-
-#wfhHand .heading{
-  text-align:center;
-  font-size:19px;
-  font-weight:800;
-  color:#c2185b;
-  margin-bottom:8px;
-}
-
-#wfhHand .desc{
-  text-align:center;
-  font-size:13px;
-  line-height:1.8;
-  color:#66515f;
-  margin-bottom:20px;
-}
-
-#wfhHand .info{
-  background:#fff5f9;
-  border:1px solid #f7d5e3;
-  border-radius:14px;
-  padding:14px;
-  margin-bottom:12px;
-}
-
-#wfhHand .info strong{
   display:block;
-  font-size:14px;
-  color:#ad1457;
-  margin-bottom:5px;
+  color:#163d66;
 }
 
-#wfhHand .info p{
+#wfhMobile .item p{
+  font-size:10px;
+  color:#718096;
+  line-height:1.6;
+  margin:3px 0 0;
+}
+
+#wfhMobile .notice{
+  background:#fff8e9;
+  border:1px solid #f1dfb9;
+  border-radius:11px;
+  padding:12px;
+  margin-top:14px;
+}
+
+#wfhMobile .notice strong{
   font-size:12px;
-  margin:0;
+  color:#956d20;
+}
+
+#wfhMobile .notice p{
+  font-size:10px;
   line-height:1.7;
-  color:#594652;
+  color:#786648;
+  margin:5px 0 0;
 }
 
-#wfhHand .highlight{
-  background:linear-gradient(135deg,#fff0f6,#ffe0ed);
-  border-radius:15px;
-  padding:16px;
+#wfhMobile .cta{
   text-align:center;
-  margin:18px 0;
-}
-
-#wfhHand .highlight h3{
-  color:#c2185b;
-  font-size:17px;
-  margin:0 0 7px;
-}
-
-#wfhHand .highlight p{
-  font-size:12px;
-  line-height:1.7;
-  margin:0;
-}
-
-#wfhHand .join{
-  display:block;
-  text-align:center;
-  text-decoration:none;
-  color:white !important;
-  background:linear-gradient(135deg,#00c853,#009624);
-  padding:16px 12px;
-  border-radius:13px;
   font-size:16px;
   font-weight:800;
-  box-shadow:0 6px 0 #087b35;
-  margin:20px 0 12px;
-  animation:zoom 2s infinite;
+  color:#123b65;
+  margin-top:19px;
 }
 
-@keyframes zoom{
-  0%,100%{transform:scale(1)}
-  50%{transform:scale(1.035)}
-}
-
-#wfhHand .note{
-  font-size:11px;
+#wfhMobile .ctaText{
   text-align:center;
+  font-size:10px;
+  color:#77869a;
   line-height:1.7;
-  color:#806a78;
+  margin:6px 0 15px;
 }
 
-#wfhHand .footer{
+#wfhMobile .join{
+  display:block;
+  width:100%;
+  padding:14px 8px;
   text-align:center;
-  padding:16px 10px;
-  font-size:11px;
-  color:#987487;
+  border-radius:10px;
+  background:linear-gradient(135deg,#10a7e8,#0873c5);
+  box-shadow:0 4px 0 #07518a;
+  color:#fff!important;
+  font-size:14px;
+  font-weight:800;
+  text-decoration:none;
+  animation:pulseJoin 2s infinite;
+}
+
+@keyframes pulseJoin{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.025)}
+}
+
+#wfhMobile .footer{
+  background:#0a1b31;
+  color:#b8c8dc;
+  padding:15px 8px;
+  text-align:center;
+  font-size:10px;
   line-height:1.8;
 }
 
-@media(max-width:380px){
-  #wfhHand h1{font-size:21px}
-  #wfhHand .content{padding:15px}
+#wfhMobile .footer strong{color:#e7c77f}
+
+@media(max-width:360px){
+  #wfhMobile{padding:5px}
+  #wfhMobile .header h1{font-size:20px}
+  #wfhMobile .body{padding:13px 10px}
 }
 </style>
 
-<div id="wfhHand">
- <div class="main">
-  <div class="card">
+<div id="wfhMobile">
+ <div class="card">
 
-   <div class="header">
-    <div class="logo">✍️</div>
-    <h1>HANDWRITING JOB</h1>
-    <div class="subtitle">Work From Home Opportunity</div>
+  <div class="header">
+   <div class="logo">✍️</div>
+   <h1>HANDWRITING JOB</h1>
+   <p>Work From Home Opportunity</p>
+  </div>
+
+  <div class="body">
+
+   <div class="status">✓ JOB DETAILS & INFORMATION</div>
+
+   <div class="heading">Writing Work Opportunity</div>
+
+   <div class="intro">
+    Explore handwriting and copywriting tasks
+    that can be completed from home.
    </div>
 
-   <div class="content">
-
-    <div class="verified">✓ JOB INFORMATION</div>
-
-    <div class="heading">
-     Start Your Writing Work
+   <div class="item">
+    <div class="icon">✍️</div>
+    <div>
+     <strong>Job Category</strong>
+     <p>Handwriting / Copy Writing</p>
     </div>
+   </div>
 
-    <div class="desc">
-     Complete handwriting and copywriting tasks
-     from the comfort of your home.
-     Learn the work process and task requirements
-     before getting started.
+   <div class="item">
+    <div class="icon">🏠</div>
+    <div>
+     <strong>Work Location</strong>
+     <p>Work From Home – Remote Tasks</p>
     </div>
+   </div>
 
-    <div class="info">
-     <strong>✍️ Job Type</strong>
-     <p>Handwriting / Copy Writing Work</p>
+   <div class="item">
+    <div class="icon">💰</div>
+    <div>
+     <strong>Payment System</strong>
+     <p>Per approved page or completed task. Rates shared before work.</p>
     </div>
+   </div>
 
-    <div class="info">
-     <strong>🏠 Work Location</strong>
-     <p>Work From Home – No Office Required</p>
+   <div class="item">
+    <div class="icon">📋</div>
+    <div>
+     <strong>Work Process</strong>
+     <p>Receive instructions, complete tasks and submit for review.</p>
     </div>
+   </div>
 
-    <div class="info">
-     <strong>💰 Payment System</strong>
-     <p>Payment based on approved pages or completed tasks. Rates will be shared before starting.</p>
+   <div class="item">
+    <div class="icon">⏰</div>
+    <div>
+     <strong>Flexible Timing</strong>
+     <p>Complete tasks within the assigned deadline.</p>
     </div>
+   </div>
 
-    <div class="info">
-     <strong>📋 Work Process</strong>
-     <p>Receive instructions, complete the writing task and submit your work for review.</p>
-    </div>
-
-    <div class="info">
-     <strong>⏰ Flexible Work</strong>
-     <p>Complete assigned work according to the given deadline.</p>
-    </div>
-
-    <div class="highlight">
-     <h3>Interested in Writing Work?</h3>
-     <p>Join our Telegram channel to check available tasks, eligibility and complete job details.</p>
-    </div>
-
-    <a class="join"
-       href="https://t.me/YOUR_TELEGRAM_LINK"
-       target="_blank">
-       ✈ JOIN TELEGRAM NOW
-    </a>
-
-    <div class="note">
-     Please read all job conditions, payment rates
-     and task requirements before accepting work.
+   <div class="notice">
+    <strong>⚠ Important Information</strong>
+    <p>
+     Check eligibility, task availability, payment
+     rates and terms before accepting work.
      No guaranteed income is promised.
-    </div>
-
+    </p>
    </div>
 
-   <div class="footer">
-    © 2026 Handwriting Work From Home<br>
-    Information & Task Updates
+   <div class="cta">Interested in This Job?</div>
+
+   <div class="ctaText">
+    Join our Telegram channel for job updates
+    and complete details.
    </div>
+
+   <a class="join"
+      href="https://t.me/YOUR_TELEGRAM_LINK"
+      target="_blank">
+      ✈ JOIN TELEGRAM NOW
+   </a>
 
   </div>
+
+  <div class="footer">
+   <strong>HANDWRITING JOB PORTAL</strong><br>
+   Work From Home | Writing Opportunities<br>
+   © 2026 All Rights Reserved
+  </div>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1487676593547523');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1487676593547523&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
  </div>
 </div>
